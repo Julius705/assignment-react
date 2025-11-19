@@ -1,0 +1,12 @@
+.eggContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.eggSection {
+  background-color: red;
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}

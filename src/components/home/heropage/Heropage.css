@@ -1,0 +1,16 @@
+.heroContainer{
+  background-image: url("../../../assets/images/desktop/image-header.jpg");
+  min-height: 100vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.heroText{
+  text-transform: uppercase;
+  text-align: center;
+  font-family: "Roboto Mono", monospace;
+  color: white;
+}
+.arrow{
+  text-align: center;
+}
