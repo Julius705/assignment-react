@@ -1,0 +1,13 @@
+.photoSection {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  img {
+  }
+}
+@media (max-width: 768px) {
+  .photoSection {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
+}
